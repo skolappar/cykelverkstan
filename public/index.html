@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cykelverkstan – cykelns delar och hur de samverkar</title>
+<meta name="description" content="Lär dig cykelns delar – ram, hjul, kedja, broms och växel – och hur de samverkar när du trampar, svänger och bromsar. Teknik åk 4–6.">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-07">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#f7f2e6;--text:#243038;--accent:#b5502f;--mork:#7d3520;--ljus:#f0d3c4;--stjarna:#e8b53a;--fel:#c0392b;--kort:#fffdf7;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad"></p>
+  <div class="scen" id="scen"></div>
+  <div class="kortrad" id="kortrad"></div>
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+  <div class="nastarad" id="nastarad"><button class="nasta" id="nasta" hidden>Nästa</button></div>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Cykelverkstan</h1>
+    <p class="underrubrik">Titta på cykelns delar, ta reda på vad de gör och hur de hänger ihop.</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Cykelverkstan tränar hur delarna i ett tekniskt system benämns och samverkar. Nivå 1: barnet känner igen en del på formen och väljer rätt namn – ram, sadel, styre, hjul och kedja. Nivå 2: delen kopplas till sin funktion – styra, bära, driva och bromsa. Nivå 3: samverkan – kraften från pedalen via vevparti och kedja till bakhjulet, styrning via styrstam och framgaffel, bromsens väg från handtag till hjul, och varför ramen är byggd av trianglar.</p>
+      <p><strong>Teknik åk 4–6.</strong> Det som tränas är att namnge komponenter i ett vanligt tekniskt system och förklara hur de samverkar – inte att meka, utan att förstå systemet.</p>
+      <p class="lgr22">Kursplan, teknik åk 4–6: ”Hur några komponenter i vanliga tekniska system benämns och samverkar, till exempel i en cykel eller i ett enkelt produktions- eller transportsystem.”</p>
+      <p>15 uppgifter i tre nivåer. Ett fel kostar ingen stjärna; efter två fel pulserar rätt svar. Fakta: Lgr22 teknik, NE:s skolmaterial om cykeln och Cykelfrämjandet. Röst: OmniVoice · CC BY-NC. Inga uppgifter sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-07</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">5 av 5 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Du kan cykelns delar och vet hur de samverkar.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 15 av 15</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
