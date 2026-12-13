@@ -69,7 +69,7 @@ window.CYKEL = {
     { niva: 2, del: "vaxel", visar: "vaxel",
       fraga: "Vilken del gör att det går lättare att trampa i en backe?",
       kort: ["Växeln", "Däcket", "Styret"], ratt: 0,
-      forklaring: "Växeln flyttar kedjan till ett större drev bak. Då behöver du trampa lättare, men cykeln går långsammare." },
+      forklaring: "Växeln flyttar kedjan till ett större drev bak. Då blir det lättare att trampa, men cykeln går långsammare." },
 
     /* ---------- nivå 3: samverkan ---------- */
     { niva: 3, del: "vevparti", visar: "vevparti",

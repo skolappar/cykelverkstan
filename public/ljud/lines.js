@@ -17,7 +17,7 @@ window.__ROST = {
  "Vilken del gör att du kan stanna?": "15a0a40e6c",
  "Rätt! Bromsen klämmer mot hjulet. Friktionen gör att cykeln saktar in och stannar.": "a6b8c04c74",
  "Vilken del gör att det går lättare att trampa i en backe?": "1e7ae1b9b0",
- "Rätt! Växeln flyttar kedjan till ett större drev bak. Då behöver du trampa lättare, men cykeln går långsammare.": "ed94190462",
+ "Rätt! Växeln flyttar kedjan till ett större drev bak. Då blir det lättare att trampa, men cykeln går långsammare.": "b31a7ad5d2",
  "Du trampar. I vilken ordning går kraften?": "ba680fa282",
  "Rätt! Pedalerna vrider vevpartiet, vevpartiet drar kedjan och kedjan drar bakhjulet.": "92e5d1e477",
  "Vilka delar gör att framhjulet svänger när du vrider på styret?": "7d1c575044",

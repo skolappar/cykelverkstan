@@ -121,7 +121,11 @@
   function ritaKort() {
     const u = nu();
     elKort.innerHTML = "";
-    u.kort.forEach((text, i) => {
+    // the cards in a new order each time, so the right answer is not always in the same place
+    const ordning = u.kort.map((_, i) => i);
+    for (let j = ordning.length - 1; j > 0; j--) { const k = Math.floor(Math.random() * (j + 1)); [ordning[j], ordning[k]] = [ordning[k], ordning[j]]; }
+    ordning.forEach((i) => {
+      const text = u.kort[i];
       const b = document.createElement("button");
       b.className = "kort";
       b.dataset.i = i;
